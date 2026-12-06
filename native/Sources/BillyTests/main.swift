@@ -413,9 +413,9 @@ runner.test("diagnostics export is redacted") {
     status.device_id = "sk-ant-api03-AAAAAAAAAAAAAAAAAAAA"
     let doctor = try decode(DoctorReport.self, Samples.doctor)
     let data = try DiagnosticsExport.make(status: status, doctor: doctor, connection: .connected, service: "on",
-                                          appVersion: "0.1.0", home: "/Users/ahri")
+                                          appVersion: "0.1.0", home: "/Users/example")
     let text = String(decoding: data, as: UTF8.self)
-    try expect(!text.contains("/Users/ahri"), "home path must be redacted")
+    try expect(!text.contains("/Users/example"), "home path must be redacted")
     try expect(!text.contains("sk-ant-api03"), "API keys must be redacted")
     try expect(text.contains("~/.hermes/node/bin/node"))
     try expect(DiagnosticsExport.redact("Authorization: Bearer abcdefghijklmnopqrstuvwxyz").contains("[REDACTED]"))

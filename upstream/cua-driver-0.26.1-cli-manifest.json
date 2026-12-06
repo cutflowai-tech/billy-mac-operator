@@ -1,5 +1,5 @@
 {
-  "binary_path": "/Users/ahri/.local/bin/cua-driver",
+  "binary_path": "/Users/example/.local/bin/cua-driver",
   "binary_version": "0.26.1",
   "features": {
     "portal_capture": false,
@@ -10,7 +10,7 @@
     "args": [
       "mcp"
     ],
-    "command": "/Users/ahri/.local/bin/cua-driver"
+    "command": "/Users/example/.local/bin/cua-driver"
   },
   "schema_version": "1",
   "subcommands": [
